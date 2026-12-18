@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T14:29:17.656400+08:00",
-  "last_updated_utc": "2026-12-18T06:29:17.656410+00:00",
+  "last_updated": "2026-12-18T21:17:56.657683+08:00",
+  "last_updated_utc": "2026-12-18T13:17:56.657695+00:00",
   "vix": {
     "vix9d": {
       "symbol": "^VIX9D",
@@ -34,13 +34,13 @@
     },
     "vix": {
       "symbol": "^VIX",
-      "current": 20.38,
-      "prev": 23.77,
-      "change": -3.39,
-      "change_pct": -14.26,
+      "current": 20.76,
+      "prev": 20.38,
+      "change": 0.38,
+      "change_pct": 1.86,
       "high_52w": 35.89,
       "low_52w": 14.84,
-      "data_date": "2026-12-17"
+      "data_date": "2026-12-18"
     },
     "twii": {
       "symbol": "^TWII",
@@ -143,42 +143,42 @@
     },
     "nikkei": {
       "symbol": "^N225",
-      "current": 60342.04,
+      "current": 60482.35,
       "prev": 59765.96,
-      "change": 576.08,
-      "change_pct": 0.96,
+      "change": 716.39,
+      "change_pct": 1.2,
       "high_52w": 72366.34,
       "low_52w": 44550.85,
       "data_date": "2026-12-18",
-      "ma20": 59115.47,
-      "ma20_diff_pct": 2.07,
-      "ma60": 62473.21,
-      "ma60_diff_pct": -3.41,
-      "ma240": 61153.03,
-      "ma240_diff_pct": -1.33,
+      "ma20": 59122.48,
+      "ma20_diff_pct": 2.3,
+      "ma60": 62475.55,
+      "ma60_diff_pct": -3.19,
+      "ma240": 61153.61,
+      "ma240_diff_pct": -1.1,
       "high_recent": 70683.98,
-      "high_recent_diff_pct": -14.63
+      "high_recent_diff_pct": -14.43
     },
     "kospi": {
       "symbol": "^KS11",
-      "current": 5115.39,
+      "current": 5150.48,
       "prev": 5153.66,
-      "change": -38.27,
-      "change_pct": -0.74,
+      "change": -3.18,
+      "change_pct": -0.06,
       "high_52w": 9114.55,
       "low_52w": 3386.05,
       "data_date": "2026-12-18",
-      "ma20": 5116.6,
-      "ma20_diff_pct": -0.02,
-      "ma60": 5616.69,
-      "ma60_diff_pct": -8.93,
-      "ma240": 6250.55,
-      "ma240_diff_pct": -18.16,
+      "ma20": 5118.36,
+      "ma20_diff_pct": 0.63,
+      "ma60": 5617.28,
+      "ma60_diff_pct": -8.31,
+      "ma240": 6250.7,
+      "ma240_diff_pct": -17.6,
       "high_recent": 7080.92,
-      "high_recent_diff_pct": -27.76,
-      "volume_today": 170037.0,
+      "high_recent_diff_pct": -27.26,
+      "volume_today": 227718.0,
       "volume_max_recent": 423100.0,
-      "volume_ratio": 40.2
+      "volume_ratio": 53.8
     },
     "tpex": {
       "symbol": "TPEX",
@@ -590,7 +590,6 @@
     },
     "vix": {
       "dates": [
-        "2026-09-25",
         "2026-09-28",
         "2026-09-29",
         "2026-09-30",
@@ -649,10 +648,10 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "closes": [
-        14.87,
         16.07,
         16.04,
         16.34,
@@ -711,7 +710,8 @@
         24.61,
         25.4,
         23.77,
-        20.38
+        20.38,
+        20.76
       ]
     },
     "twii": {
@@ -1467,7 +1467,7 @@
         58198.21,
         58033.11,
         59765.96,
-        60342.04
+        60482.35
       ]
     },
     "kospi": {
@@ -1593,7 +1593,7 @@
         5010.04,
         5039.69,
         5153.66,
-        5115.39
+        5150.48
       ]
     },
     "tpex": {
@@ -2385,14 +2385,14 @@
         40.49,
         39.1,
         37.6,
-        37.52
+        37.53
       ]
     }
   },
   "cnn_fear_greed": {
-    "current": 32.0,
+    "current": 33.8,
     "rating": "fear",
-    "data_timestamp": "2026-12-18T01:00:00Z",
+    "data_timestamp": "2026-12-18T13:02:11Z",
     "prev_close": 32.0,
     "prev_1week": 27.8,
     "prev_1month": 29.9,
@@ -2400,29 +2400,22 @@
     "history_dates": [
       1797465600000.0,
       1797552000000.0,
-      1797555600000.0
+      1797598931000.0
     ],
     "history_values": [
-      32.0,
-      32.0,
-      32.0
+      33.9,
+      33.7,
+      33.8
     ]
   },
   "institutional": {
-    "date": "20261217",
-    "title": "115年12月17日 三大法人買賣金額統計表",
-    "foreign": -9622156445,
-    "investment_trust": 19512394699,
-    "dealer": 3735301244,
-    "total_net": 13625539498,
+    "date": "20261218",
+    "title": "115年12月18日 三大法人買賣金額統計表",
+    "foreign": 20770858207,
+    "investment_trust": -1082472535,
+    "dealer": 2938250823,
+    "total_net": 22626636495,
     "history": [
-      {
-        "date": "20260918",
-        "foreign": 86994361942,
-        "investment_trust": 8153449132,
-        "dealer": 14181867318,
-        "total": 109329678392
-      },
       {
         "date": "20260921",
         "foreign": 20478937999,
@@ -2835,6 +2828,13 @@
         "investment_trust": 19512394699,
         "dealer": 3735301244,
         "total": 13625539498
+      },
+      {
+        "date": "20261218",
+        "foreign": 20770858207,
+        "investment_trust": -1082472535,
+        "dealer": 2938250823,
+        "total": 22626636495
       }
     ]
   },
@@ -2853,30 +2853,30 @@
       },
       {
         "indicator": "US VIX",
-        "value": 20.38,
+        "value": 20.76,
         "signal": 5,
-        "label": "美股VIX正常(20.4：18-25)：中性",
+        "label": "美股VIX正常(20.8：18-25)：中性",
         "weight": "15%"
       },
       {
         "indicator": "VIX期限結構",
-        "value": -0.9,
+        "value": -1.28,
         "signal": -15,
-        "label": "VIX期限結構正常順向(VIX9D 19.5 < VIX 20.4 < 3M 22.0)：市場自滿",
+        "label": "VIX期限結構正常順向(VIX9D 19.5 < VIX 20.8 < 3M 22.0)：市場自滿",
         "weight": "15%"
       },
       {
         "indicator": "CNN恐懼貪婪",
-        "value": 32.0,
+        "value": 33.8,
         "signal": 25,
-        "label": "CNN恐懼(32：26-45)：市場偏悲觀，偏多",
+        "label": "CNN恐懼(34：26-45)：市場偏悲觀，偏多",
         "weight": "15%"
       },
       {
         "indicator": "三大法人",
-        "value": 136.3,
+        "value": 226.3,
         "signal": 80,
-        "label": "三大法人合計大買(136.3億)：強力護盤，多方訊號",
+        "label": "三大法人合計大買(226.3億)：強力護盤，多方訊號",
         "weight": "25%"
       }
     ],
@@ -2888,7 +2888,7 @@
       "institutional": 20.0
     }
   },
-  "analysis": "【市場總覽】\n台股加權指數目前報 38,437 點。\n\n【波動率分析】\n台灣VIX（VIXTWN）目前為 37.52，處於極度恐慌水準。\n美股VIX目前為 20.38，市場情緒偏高。\nVIX期限結構正常順向（VIX9D=19.48 < VIX=20.38 < VIX3M=22.01），市場處於相對平靜狀態。\n\n【市場情緒分析】\nCNN恐懼貪婪指數目前為 32（恐懼）。\n市場偏向悲觀，但未達極端，可逐步加碼。\n\n【三大法人動向】\n今日三大法人合計買超 136.3 億元。\n  • 外資：賣超 96.2 億元（市場主力，對台股方向影響最大）\n  • 投信：買超 195.1 億元（國內基金動向，反映內資信心）\n  • 自營商：買超 37.4 億元（短線交易為主，可作輔助參考）\n\n【綜合研判】\n綜合波動率指標、市場情緒及法人動向，本系統計算綜合信號分數為 +43.2 分（滿分 ±100），\n目前市場判斷為「偏多」。\n整體訊號偏多，可逐步建立多頭部位，但勿過度集中，建議搭配個股選擇及風險控管。\n\n⚠️ 本分析僅供參考，不構成投資建議。投資有風險，入市需謹慎。",
+  "analysis": "【市場總覽】\n台股加權指數目前報 38,437 點。\n\n【波動率分析】\n台灣VIX（VIXTWN）目前為 37.52，處於極度恐慌水準。\n美股VIX目前為 20.76，市場情緒偏高。\nVIX期限結構正常順向（VIX9D=19.48 < VIX=20.76 < VIX3M=22.01），市場處於相對平靜狀態。\n\n【市場情緒分析】\nCNN恐懼貪婪指數目前為 34（恐懼）。\n市場偏向悲觀，但未達極端，可逐步加碼。\n\n【三大法人動向】\n今日三大法人合計買超 226.3 億元。\n  • 外資：買超 207.7 億元（市場主力，對台股方向影響最大）\n  • 投信：賣超 10.8 億元（國內基金動向，反映內資信心）\n  • 自營商：買超 29.4 億元（短線交易為主，可作輔助參考）\n\n【綜合研判】\n綜合波動率指標、市場情緒及法人動向，本系統計算綜合信號分數為 +43.2 分（滿分 ±100），\n目前市場判斷為「偏多」。\n整體訊號偏多，可逐步建立多頭部位，但勿過度集中，建議搭配個股選擇及風險控管。\n\n⚠️ 本分析僅供參考，不構成投資建議。投資有風險，入市需謹慎。",
   "drai": {
     "as_of": "12/18/2026",
     "holdings": [
@@ -3335,58 +3335,14 @@
     ]
   },
   "scan": {
-    "as_of": "2026/12/18 14:29",
+    "as_of": "2026/12/18 21:17",
     "candidates": [
-      {
-        "code": "1519",
-        "name": "華城",
-        "close": 617.0,
-        "change_pct": 5.65,
-        "vol_b": 35.6,
-        "tech_score": 42,
-        "chip_score": 26,
-        "val_score": 5,
-        "total_score": 73,
-        "signals": [
-          "RSI64",
-          "MACD↑",
-          "量增4.0×",
-          "↑46%",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 584.0,
-        "div_yield": 2.05
-      },
-      {
-        "code": "3706",
-        "name": "神達",
-        "close": 65.3,
-        "change_pct": 2.03,
-        "vol_b": 18.5,
-        "tech_score": 33,
-        "chip_score": 30,
-        "val_score": 10,
-        "total_score": 73,
-        "signals": [
-          "RSI62",
-          "量增3.7×",
-          "↑24%",
-          "外資↑",
-          "投信↑",
-          "法人雙買",
-          "殖6.2%"
-        ],
-        "pe": 64.0,
-        "div_yield": 6.25
-      },
       {
         "code": "6285",
         "name": "啟碁",
         "close": 252.0,
         "change_pct": -1.37,
-        "vol_b": 157.2,
+        "vol_b": 159.0,
         "tech_score": 42,
         "chip_score": 30,
         "val_score": 0,
@@ -3400,83 +3356,19 @@
           "投信↑",
           "法人雙買"
         ],
-        "pe": 255.5,
-        "div_yield": 1.68
-      },
-      {
-        "code": "2412",
-        "name": "中華電",
-        "close": 172.5,
-        "change_pct": 0.88,
-        "vol_b": 24.9,
-        "tech_score": 38,
-        "chip_score": 26,
-        "val_score": 5,
-        "total_score": 69,
-        "signals": [
-          "多頭排列",
-          "RSI64",
-          "MACD↑",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 171.0,
-        "div_yield": 3.04
-      },
-      {
-        "code": "3044",
-        "name": "健鼎",
-        "close": 524.0,
-        "change_pct": -1.87,
-        "vol_b": 22.3,
-        "tech_score": 34,
-        "chip_score": 30,
-        "val_score": 5,
-        "total_score": 69,
-        "signals": [
-          "RSI53",
-          "MACD↑",
-          "↑30%",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 534.0,
-        "div_yield": 2.38
-      },
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "close": 4585.0,
-        "change_pct": 2.34,
-        "vol_b": 215.4,
-        "tech_score": 42,
-        "chip_score": 26,
-        "val_score": 0,
-        "total_score": 68,
-        "signals": [
-          "多頭排列",
-          "RSI63",
-          "MACD↑",
-          "↑42%",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 4480.0,
-        "div_yield": 0.73
+        "pe": 252.0,
+        "div_yield": 1.71
       },
       {
         "code": "2464",
         "name": "盟立",
         "close": 198.5,
         "change_pct": 9.97,
-        "vol_b": 83.2,
+        "vol_b": 85.1,
         "tech_score": 42,
-        "chip_score": 26,
+        "chip_score": 30,
         "val_score": 0,
-        "total_score": 68,
+        "total_score": 72,
         "signals": [
           "RSI69",
           "MACD↑",
@@ -3486,19 +3378,19 @@
           "投信↑",
           "法人雙買"
         ],
-        "pe": 180.5,
-        "div_yield": 0.26
+        "pe": 198.5,
+        "div_yield": 0.24
       },
       {
         "code": "2049",
         "name": "上銀",
         "close": 348.0,
         "change_pct": 8.58,
-        "vol_b": 72.4,
+        "vol_b": 74.4,
         "tech_score": 42,
-        "chip_score": 26,
+        "chip_score": 30,
         "val_score": 0,
-        "total_score": 68,
+        "total_score": 72,
         "signals": [
           "RSI63",
           "MACD↑",
@@ -3508,40 +3400,41 @@
           "投信↑",
           "法人雙買"
         ],
-        "pe": 320.5,
-        "div_yield": 0.62
+        "pe": 348.0,
+        "div_yield": 0.57
       },
       {
-        "code": "2027",
-        "name": "大成鋼",
-        "close": 47.15,
-        "change_pct": -0.32,
-        "vol_b": 11.8,
-        "tech_score": 33,
-        "chip_score": 30,
-        "val_score": 5,
+        "code": "1519",
+        "name": "華城",
+        "close": 617.0,
+        "change_pct": 5.65,
+        "vol_b": 37.1,
+        "tech_score": 42,
+        "chip_score": 26,
+        "val_score": 0,
         "total_score": 68,
         "signals": [
-          "RSI60",
-          "量增1.7×",
-          "↑11%",
+          "RSI64",
+          "MACD↑",
+          "量增4.0×",
+          "↑46%",
           "外資↑",
           "投信↑",
           "法人雙買"
         ],
-        "pe": 47.3,
-        "div_yield": 3.17
+        "pe": 617.0,
+        "div_yield": 1.94
       },
       {
         "code": "3035",
         "name": "智原",
         "close": 193.0,
         "change_pct": 0.26,
-        "vol_b": 27.4,
+        "vol_b": 27.8,
         "tech_score": 42,
-        "chip_score": 22,
+        "chip_score": 26,
         "val_score": 0,
-        "total_score": 64,
+        "total_score": 68,
         "signals": [
           "RSI60",
           "MACD↑",
@@ -3551,36 +3444,188 @@
           "投信↑",
           "法人雙買"
         ],
-        "pe": 192.5,
-        "div_yield": 0.94
+        "pe": 193.0,
+        "div_yield": 0.93
       },
       {
-        "code": "2395",
-        "name": "研華",
-        "close": 776.0,
-        "change_pct": 9.92,
-        "vol_b": 76.6,
-        "tech_score": 32,
-        "chip_score": 30,
+        "code": "6919",
+        "name": "康霈*",
+        "close": 85.4,
+        "change_pct": 4.15,
+        "vol_b": 15.9,
+        "tech_score": 42,
+        "chip_score": 26,
         "val_score": 0,
-        "total_score": 62,
+        "total_score": 68,
         "signals": [
+          "RSI69",
           "MACD↑",
-          "量增3.2×",
-          "↑49%",
+          "量增2.1×",
+          "↑32%",
           "外資↑",
           "投信↑",
           "法人雙買"
         ],
-        "pe": 706.0,
-        "div_yield": 1.58
+        "pe": 85.4,
+        "div_yield": null
+      },
+      {
+        "code": "4576",
+        "name": "大銀微系統",
+        "close": 288.0,
+        "change_pct": 9.92,
+        "vol_b": 20.3,
+        "tech_score": 40,
+        "chip_score": 26,
+        "val_score": 0,
+        "total_score": 66,
+        "signals": [
+          "多頭排列",
+          "MACD↑",
+          "量增1.5×",
+          "↑95%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 288.0,
+        "div_yield": 0.28
+      },
+      {
+        "code": "3704",
+        "name": "合勤控",
+        "close": 46.25,
+        "change_pct": -2.84,
+        "vol_b": 12.9,
+        "tech_score": 40,
+        "chip_score": 26,
+        "val_score": 0,
+        "total_score": 66,
+        "signals": [
+          "多頭排列",
+          "MACD↑",
+          "量增1.9×",
+          "↑47%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 46.25,
+        "div_yield": 0.86
+      },
+      {
+        "code": "3044",
+        "name": "健鼎",
+        "close": 524.0,
+        "change_pct": -1.87,
+        "vol_b": 22.8,
+        "tech_score": 34,
+        "chip_score": 26,
+        "val_score": 5,
+        "total_score": 65,
+        "signals": [
+          "RSI53",
+          "MACD↑",
+          "↑30%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 524.0,
+        "div_yield": 2.42
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "close": 4585.0,
+        "change_pct": 2.34,
+        "vol_b": 231.6,
+        "tech_score": 42,
+        "chip_score": 22,
+        "val_score": 0,
+        "total_score": 64,
+        "signals": [
+          "多頭排列",
+          "RSI63",
+          "MACD↑",
+          "↑42%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 4585.0,
+        "div_yield": 0.71
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "close": 1840.0,
+        "change_pct": 0.55,
+        "vol_b": 136.2,
+        "tech_score": 34,
+        "chip_score": 30,
+        "val_score": 0,
+        "total_score": 64,
+        "signals": [
+          "RSI59",
+          "MACD↑",
+          "↑50%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 1840.0,
+        "div_yield": 0.82
+      },
+      {
+        "code": "3715",
+        "name": "定穎投控",
+        "close": 160.5,
+        "change_pct": -5.59,
+        "vol_b": 47.3,
+        "tech_score": 42,
+        "chip_score": 22,
+        "val_score": 0,
+        "total_score": 64,
+        "signals": [
+          "多頭排列",
+          "RSI53",
+          "MACD↑",
+          "↑41%",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 160.5,
+        "div_yield": 0.67
+      },
+      {
+        "code": "2466",
+        "name": "冠西電",
+        "close": 405.0,
+        "change_pct": 3.71,
+        "vol_b": 15.4,
+        "tech_score": 38,
+        "chip_score": 26,
+        "val_score": 0,
+        "total_score": 64,
+        "signals": [
+          "多頭排列",
+          "RSI52",
+          "MACD↑",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 405.0,
+        "div_yield": null
       },
       {
         "code": "4916",
         "name": "事欣科",
         "close": 115.5,
         "change_pct": 3.12,
-        "vol_b": 47.6,
+        "vol_b": 47.9,
         "tech_score": 50,
         "chip_score": 12,
         "val_score": 0,
@@ -3593,15 +3638,15 @@
           "↑28%",
           "外資↑"
         ],
-        "pe": 112.0,
-        "div_yield": 0.45
+        "pe": 115.5,
+        "div_yield": 0.43
       },
       {
         "code": "2548",
         "name": "華固",
         "close": 106.5,
         "change_pct": 5.45,
-        "vol_b": 14.4,
+        "vol_b": 14.6,
         "tech_score": 40,
         "chip_score": 12,
         "val_score": 10,
@@ -3612,17 +3657,17 @@
           "量增6.4×",
           "↑20%",
           "投信↑",
-          "殖8.4%"
+          "殖8.0%"
         ],
-        "pe": 101.0,
-        "div_yield": 8.42
+        "pe": 106.5,
+        "div_yield": 7.98
       },
       {
         "code": "3036",
         "name": "文曄",
         "close": 194.0,
         "change_pct": 4.3,
-        "vol_b": 66.3,
+        "vol_b": 67.3,
         "tech_score": 38,
         "chip_score": 12,
         "val_score": 10,
@@ -3632,37 +3677,17 @@
           "量增4.1×",
           "↑19%",
           "投信↑",
-          "殖4.2%"
+          "殖4.0%"
         ],
-        "pe": 186.0,
-        "div_yield": 4.19
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "close": 211.0,
-        "change_pct": -1.17,
-        "vol_b": 45.5,
-        "tech_score": 25,
-        "chip_score": 30,
-        "val_score": 5,
-        "total_score": 60,
-        "signals": [
-          "RSI50",
-          "↑20%",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 213.5,
-        "div_yield": 2.34
+        "pe": 194.0,
+        "div_yield": 4.02
       },
       {
         "code": "2451",
         "name": "創見",
         "close": 260.5,
         "change_pct": -1.51,
-        "vol_b": 29.3,
+        "vol_b": 29.7,
         "tech_score": 38,
         "chip_score": 12,
         "val_score": 10,
@@ -3674,37 +3699,56 @@
           "投信↑",
           "殖4.5%"
         ],
-        "pe": 264.5,
-        "div_yield": 4.45
+        "pe": 260.5,
+        "div_yield": 4.52
       },
       {
-        "code": "6446",
-        "name": "藥華藥",
-        "close": 1225.0,
-        "change_pct": -2.78,
-        "vol_b": 18.7,
-        "tech_score": 37,
-        "chip_score": 22,
-        "val_score": 0,
+        "code": "2471",
+        "name": "資通",
+        "close": 95.2,
+        "change_pct": -4.03,
+        "vol_b": 26.8,
+        "tech_score": 42,
+        "chip_score": 12,
+        "val_score": 5,
         "total_score": 59,
         "signals": [
           "多頭排列",
-          "RSI50",
+          "RSI69",
           "MACD↑",
-          "↑11%",
+          "↑52%",
+          "外資↑"
+        ],
+        "pe": 95.2,
+        "div_yield": 3.48
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "close": 776.0,
+        "change_pct": 9.92,
+        "vol_b": 81.4,
+        "tech_score": 32,
+        "chip_score": 26,
+        "val_score": 0,
+        "total_score": 58,
+        "signals": [
+          "MACD↑",
+          "量增3.2×",
+          "↑49%",
           "外資↑",
           "投信↑",
           "法人雙買"
         ],
-        "pe": 1260.0,
-        "div_yield": 0.2
+        "pe": 776.0,
+        "div_yield": 1.44
       },
       {
-        "code": "3029",
-        "name": "零壹",
-        "close": 161.5,
-        "change_pct": 1.25,
-        "vol_b": 31.1,
+        "code": "6614",
+        "name": "資拓宏宇",
+        "close": 78.1,
+        "change_pct": -4.29,
+        "vol_b": 35.3,
         "tech_score": 40,
         "chip_score": 12,
         "val_score": 5,
@@ -3712,52 +3756,12 @@
         "signals": [
           "多頭排列",
           "MACD↑",
-          "量增2.1×",
-          "↑50%",
-          "投信↑"
+          "量增4.6×",
+          "↑92%",
+          "外資↑"
         ],
-        "pe": 159.5,
-        "div_yield": 3.45
-      },
-      {
-        "code": "2382",
-        "name": "廣達",
-        "close": 281.0,
-        "change_pct": 3.88,
-        "vol_b": 120.7,
-        "tech_score": 33,
-        "chip_score": 12,
-        "val_score": 10,
-        "total_score": 55,
-        "signals": [
-          "RSI52",
-          "量增3.7×",
-          "↑12%",
-          "投信↑",
-          "殖5.8%"
-        ],
-        "pe": 270.5,
-        "div_yield": 5.77
-      },
-      {
-        "code": "3702",
-        "name": "大聯大",
-        "close": 85.2,
-        "change_pct": 0.59,
-        "vol_b": 34.2,
-        "tech_score": 33,
-        "chip_score": 12,
-        "val_score": 10,
-        "total_score": 55,
-        "signals": [
-          "RSI62",
-          "量增3.0×",
-          "↑10%",
-          "投信↑",
-          "殖4.3%"
-        ],
-        "pe": 84.7,
-        "div_yield": 4.3
+        "pe": 78.1,
+        "div_yield": 2.11
       }
     ],
     "is_cached": false
