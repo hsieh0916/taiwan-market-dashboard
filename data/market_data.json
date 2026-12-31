@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T10:24:51.391611+08:00",
-  "last_updated_utc": "2026-12-31T02:24:51.391622+00:00",
+  "last_updated": "2026-12-31T15:54:14.558755+08:00",
+  "last_updated_utc": "2026-12-31T07:54:14.558763+00:00",
   "vix": {
     "vix9d": {
       "symbol": "^VIX9D",
@@ -44,21 +44,21 @@
     },
     "twii": {
       "symbol": "^TWII",
-      "current": 38688.53,
+      "current": 38835.27,
       "prev": 39075.91,
-      "change": -387.38,
-      "change_pct": -0.99,
+      "change": -240.64,
+      "change_pct": -0.62,
       "high_52w": 49822.55,
       "low_52w": 26434.94,
       "data_date": "2026-12-31",
-      "ma20": 38490.37,
-      "ma20_diff_pct": 0.51,
-      "ma60": 42011.79,
-      "ma60_diff_pct": -7.91,
-      "ma240": 40676.58,
-      "ma240_diff_pct": -4.89,
+      "ma20": 38497.7,
+      "ma20_diff_pct": 0.88,
+      "ma60": 42014.23,
+      "ma60_diff_pct": -7.57,
+      "ma240": 40677.19,
+      "ma240_diff_pct": -4.53,
       "high_recent": 49822.55,
-      "high_recent_diff_pct": -22.35
+      "high_recent_diff_pct": -22.05
     },
     "sp500": {
       "symbol": "^GSPC",
@@ -77,9 +77,9 @@
       "ma240_diff_pct": 0.25,
       "high_recent": 7818.93,
       "high_recent_diff_pct": -6.23,
-      "volume_today": 1974604000.0,
+      "volume_today": 4120980000.0,
       "volume_max_recent": 8882850000.0,
-      "volume_ratio": 22.2
+      "volume_ratio": 46.4
     },
     "nasdaq": {
       "symbol": "^IXIC",
@@ -98,9 +98,9 @@
       "ma240_diff_pct": -0.92,
       "high_recent": 27599.79,
       "high_recent_diff_pct": -10.4,
-      "volume_today": 7001674000.0,
+      "volume_today": 7900280000.0,
       "volume_max_recent": 13357710000.0,
-      "volume_ratio": 52.4
+      "volume_ratio": 59.1
     },
     "dji": {
       "symbol": "^DJI",
@@ -119,7 +119,7 @@
       "ma240_diff_pct": -1.25,
       "high_recent": 53356.12,
       "high_recent_diff_pct": -6.36,
-      "volume_today": 366927464.0,
+      "volume_today": 366920000.0,
       "volume_max_recent": 1240570000.0,
       "volume_ratio": 29.6
     },
@@ -143,71 +143,71 @@
     },
     "nikkei": {
       "symbol": "^N225",
-      "current": 60755.81,
-      "prev": 59947.27,
-      "change": 808.54,
-      "change_pct": 1.35,
+      "current": 61060.46,
+      "prev": 60755.81,
+      "change": 304.65,
+      "change_pct": 0.5,
       "high_52w": 72366.34,
       "low_52w": 46847.32,
-      "data_date": "2026-12-29",
-      "ma20": 59896.62,
-      "ma20_diff_pct": 1.43,
-      "ma60": 61812.98,
-      "ma60_diff_pct": -1.71,
-      "ma240": 61443.6,
-      "ma240_diff_pct": -1.12,
+      "data_date": "2026-12-30",
+      "ma20": 59918.01,
+      "ma20_diff_pct": 1.91,
+      "ma60": 61692.16,
+      "ma60_diff_pct": -1.02,
+      "ma240": 61479.2,
+      "ma240_diff_pct": -0.68,
       "high_recent": 70683.98,
-      "high_recent_diff_pct": -14.05,
-      "volume_today": 118900000.0,
+      "high_recent_diff_pct": -13.61,
+      "volume_today": 143400000.0,
       "volume_max_recent": 314400000.0,
-      "volume_ratio": 37.8
+      "volume_ratio": 45.6
     },
     "kospi": {
       "symbol": "^KS11",
-      "current": 5238.44,
-      "prev": 5139.09,
-      "change": 99.35,
-      "change_pct": 1.93,
+      "current": 5177.8,
+      "prev": 5238.44,
+      "change": -60.64,
+      "change_pct": -1.16,
       "high_52w": 9114.55,
       "low_52w": 3561.81,
-      "data_date": "2026-12-29",
-      "ma20": 5220.91,
-      "ma20_diff_pct": 0.34,
-      "ma60": 5444.65,
-      "ma60_diff_pct": -3.79,
-      "ma240": 6273.42,
-      "ma240_diff_pct": -16.5,
-      "high_recent": 7003.74,
-      "high_recent_diff_pct": -25.21,
-      "volume_today": 193600.0,
+      "data_date": "2026-12-30",
+      "ma20": 5215.57,
+      "ma20_diff_pct": -0.72,
+      "ma60": 5414.22,
+      "ma60_diff_pct": -4.37,
+      "ma240": 6276.03,
+      "ma240_diff_pct": -17.5,
+      "high_recent": 6941.39,
+      "high_recent_diff_pct": -25.41,
+      "volume_today": 170300.0,
       "volume_max_recent": 423100.0,
-      "volume_ratio": 45.8
+      "volume_ratio": 40.3
     },
     "tpex": {
       "symbol": "TPEX",
-      "current": 299.96,
-      "prev": 300.75,
-      "change": -0.79,
-      "change_pct": -0.26,
-      "last_date": "2026-12-30",
-      "ma20": 300.12,
-      "ma20_diff_pct": -0.05,
-      "ma60": 336.31,
-      "ma60_diff_pct": -10.81,
-      "ma240": 362.4,
-      "ma240_diff_pct": -17.23,
+      "current": 302.22,
+      "prev": 299.96,
+      "change": 2.26,
+      "change_pct": 0.75,
+      "last_date": "2026-12-31",
+      "ma20": 299.68,
+      "ma20_diff_pct": 0.85,
+      "ma60": 334.24,
+      "ma60_diff_pct": -9.58,
+      "ma240": 362.5,
+      "ma240_diff_pct": -16.63,
       "high_recent": 432.48,
-      "high_recent_diff_pct": -30.64
+      "high_recent_diff_pct": -30.12
     },
     "vixtwn": {
       "symbol": "VIXTWN",
-      "current": 37.95,
+      "current": 37.68,
       "prev": 38.08,
-      "change": -0.13,
-      "change_pct": -0.34,
+      "change": -0.4,
+      "change_pct": -1.05,
       "open": 38.97,
       "high": 38.97,
-      "low": 37.89,
+      "low": 37.47,
       "high_52w": null,
       "low_52w": null
     }
@@ -838,7 +838,7 @@
         37870.34,
         38774.44,
         39075.91,
-        38688.53
+        38835.27
       ]
     },
     "sp500": {
@@ -1347,7 +1347,6 @@
     },
     "nikkei": {
       "dates": [
-        "2026-10-02",
         "2026-10-05",
         "2026-10-06",
         "2026-10-07",
@@ -1406,10 +1405,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "closes": [
-        68309.46,
         69946.86,
         70683.98,
         70035.71,
@@ -1468,12 +1467,12 @@
         60615.39,
         60245.04,
         59947.27,
-        60755.81
+        60755.81,
+        61060.46
       ]
     },
     "kospi": {
       "dates": [
-        "2026-10-02",
         "2026-10-06",
         "2026-10-07",
         "2026-10-08",
@@ -1532,10 +1531,10 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "closes": [
-        7003.74,
         6941.39,
         6803.9,
         6625.93,
@@ -1594,12 +1593,12 @@
         5223.44,
         5246.43,
         5139.09,
-        5238.44
+        5238.44,
+        5177.8
       ]
     },
     "tpex": {
       "dates": [
-        "2025-10-03",
         "2025-10-07",
         "2025-10-08",
         "2025-10-09",
@@ -1898,10 +1897,10 @@
         "2026-12-24",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "closes": [
-        263.66,
         264.85,
         265.35,
         265.15,
@@ -2200,7 +2199,8 @@
         290.22,
         288.87,
         300.75,
-        299.96
+        299.96,
+        302.22
       ]
     },
     "vixtwn": {
@@ -2386,42 +2386,37 @@
         39.73,
         38.76,
         38.08,
-        37.95
+        37.67
       ]
     }
   },
   "cnn_fear_greed": {
     "current": 44.4,
     "rating": "fear",
-    "data_timestamp": "2026-12-30T23:59:53Z",
-    "prev_close": 49.2,
-    "prev_1week": 51.7,
+    "data_timestamp": "2026-12-31T01:00:00Z",
+    "prev_close": 44.4,
+    "prev_1week": 52.4,
     "prev_1month": 30.0,
-    "prev_1year": 46.1,
+    "prev_1year": 43.3,
     "history_dates": [
       1798588800000.0,
-      1798675193000.0
+      1798675200000.0,
+      1798678800000.0
     ],
     "history_values": [
+      44.4,
       44.4,
       44.4
     ]
   },
   "institutional": {
-    "date": "20261230",
-    "title": "115年12月30日 三大法人買賣金額統計表",
-    "foreign": -16440980663,
-    "investment_trust": 1960105129,
-    "dealer": 6615582945,
-    "total_net": -7865292589,
+    "date": "20261231",
+    "title": "115年12月31日 三大法人買賣金額統計表",
+    "foreign": -21471246986,
+    "investment_trust": -1873952397,
+    "dealer": 1222121546,
+    "total_net": -22123077837,
     "history": [
-      {
-        "date": "20261002",
-        "foreign": 2621799962,
-        "investment_trust": 5768811349,
-        "dealer": 4741375500,
-        "total": 13131986811
-      },
       {
         "date": "20261005",
         "foreign": 71896608245,
@@ -2834,20 +2829,27 @@
         "investment_trust": 1960105129,
         "dealer": 6615582945,
         "total": -7865292589
+      },
+      {
+        "date": "20261231",
+        "foreign": -21471246986,
+        "investment_trust": -1873952397,
+        "dealer": 1222121546,
+        "total": -22123077837
       }
     ]
   },
   "signal": {
-    "score": 10.2,
+    "score": 2.8,
     "outlook": "中性觀望",
     "outlook_en": "NEUTRAL",
     "color": "#ffc107",
     "details": [
       {
         "indicator": "VIXTWN",
-        "value": 37.95,
+        "value": 37.68,
         "signal": 70,
-        "label": "台灣VIX極度恐慌(38.0≥30)：逆向強買訊號",
+        "label": "台灣VIX極度恐慌(37.7≥30)：逆向強買訊號",
         "weight": "30%"
       },
       {
@@ -2873,9 +2875,9 @@
       },
       {
         "indicator": "三大法人",
-        "value": -78.7,
-        "signal": -40,
-        "label": "三大法人合計淨賣(-78.7億)：法人偏空",
+        "value": -221.2,
+        "signal": -70,
+        "label": "三大法人大量賣出(-221.2億)：空方強勢",
         "weight": "25%"
       }
     ],
@@ -2884,246 +2886,246 @@
       "vix": -2.25,
       "term_structure": -2.25,
       "cnn": 3.75,
-      "institutional": -10.0
+      "institutional": -17.5
     }
   },
-  "analysis": "【市場總覽】\n台股加權指數目前報 38,689 點。\n\n【波動率分析】\n台灣VIX（VIXTWN）目前為 37.95，處於極度恐慌水準。\n美股VIX目前為 16.82，市場情緒正常。\nVIX期限結構正常順向（VIX9D=14.80 < VIX=16.82 < VIX3M=19.12），市場處於相對平靜狀態。\n\n【市場情緒分析】\nCNN恐懼貪婪指數目前為 44（恐懼）。\n市場偏向悲觀，但未達極端，可逐步加碼。\n\n【三大法人動向】\n今日三大法人合計賣超 78.7 億元。\n  • 外資：賣超 164.4 億元（市場主力，對台股方向影響最大）\n  • 投信：買超 19.6 億元（國內基金動向，反映內資信心）\n  • 自營商：買超 66.2 億元（短線交易為主，可作輔助參考）\n\n【綜合研判】\n綜合波動率指標、市場情緒及法人動向，本系統計算綜合信號分數為 +10.2 分（滿分 ±100），\n目前市場判斷為「中性觀望」。\n市場訊號混合，建議維持現有倉位，耐心等待更明確的方向突破。可關注成交量及外資動向變化。\n\n⚠️ 本分析僅供參考，不構成投資建議。投資有風險，入市需謹慎。",
+  "analysis": "【市場總覽】\n台股加權指數目前報 38,835 點。\n\n【波動率分析】\n台灣VIX（VIXTWN）目前為 37.68，處於極度恐慌水準。\n美股VIX目前為 16.82，市場情緒正常。\nVIX期限結構正常順向（VIX9D=14.80 < VIX=16.82 < VIX3M=19.12），市場處於相對平靜狀態。\n\n【市場情緒分析】\nCNN恐懼貪婪指數目前為 44（恐懼）。\n市場偏向悲觀，但未達極端，可逐步加碼。\n\n【三大法人動向】\n今日三大法人合計賣超 221.2 億元。\n  • 外資：賣超 214.7 億元（市場主力，對台股方向影響最大）\n  • 投信：賣超 18.7 億元（國內基金動向，反映內資信心）\n  • 自營商：買超 12.2 億元（短線交易為主，可作輔助參考）\n\n【綜合研判】\n綜合波動率指標、市場情緒及法人動向，本系統計算綜合信號分數為 +2.8 分（滿分 ±100），\n目前市場判斷為「中性觀望」。\n市場訊號混合，建議維持現有倉位，耐心等待更明確的方向突破。可關注成交量及外資動向變化。\n\n⚠️ 本分析僅供參考，不構成投資建議。投資有風險，入市需謹慎。",
   "drai": {
-    "as_of": "12/30/2026",
+    "as_of": "12/31/2026",
     "holdings": [
       {
         "ticker": "FGXXX",
-        "weight": 19.63
+        "weight": 19.92
       },
       {
         "ticker": "SPXL",
-        "weight": 17.46
+        "weight": 17.18
       },
       {
         "ticker": "TQQQ",
-        "weight": 16.85
+        "weight": 16.65
       },
       {
         "ticker": "HYG",
-        "weight": 13.94
+        "weight": 14.06
       },
       {
         "ticker": "BND",
-        "weight": 13.86
+        "weight": 14.01
       },
       {
         "ticker": "IEF",
-        "weight": 13.78
+        "weight": 14.0
       },
       {
         "ticker": "UDOW",
-        "weight": 1.93
+        "weight": 1.89
       },
       {
         "ticker": "TNA",
-        "weight": 1.84
+        "weight": 1.77
       },
       {
         "ticker": "SOXL",
-        "weight": 1.6
+        "weight": 1.54
       },
       {
         "ticker": "Cash&Other",
-        "weight": -0.88
+        "weight": -1.01
       }
     ]
   },
   "heatmap": {
-    "as_of": "2026/12/31 10:24",
+    "as_of": "2026/12/31 13:30",
     "twse": [
       {
         "code": "2330",
         "name": "台積電",
         "sector": "半導體",
-        "close": 2175.0,
-        "change_pct": 0.0,
-        "cap": 563977.5,
-        "vol": 120.26
+        "close": 2150.0,
+        "change_pct": -1.15,
+        "cap": 557495.0,
+        "vol": 366.32
       },
       {
         "code": "2454",
         "name": "聯發科",
         "sector": "半導體",
-        "close": 3720.0,
-        "change_pct": 0.0,
-        "cap": 58032.0,
-        "vol": 65.88
+        "close": 3740.0,
+        "change_pct": 0.54,
+        "cap": 58344.0,
+        "vol": 134.42
       },
       {
         "code": "3711",
         "name": "日月光",
         "sector": "半導體",
-        "close": 514.0,
-        "change_pct": 0.0,
-        "cap": 38961.2,
-        "vol": 11.85
+        "close": 511.0,
+        "change_pct": -0.58,
+        "cap": 38733.8,
+        "vol": 32.88
       },
       {
         "code": "2317",
         "name": "鴻海",
         "sector": "電子",
-        "close": 225.5,
-        "change_pct": 0.0,
-        "cap": 31254.3,
-        "vol": 10.5
+        "close": 224.5,
+        "change_pct": -0.44,
+        "cap": 31115.7,
+        "vol": 37.43
       },
       {
         "code": "2308",
         "name": "台達電",
         "sector": "電子",
-        "close": 1090.0,
-        "change_pct": 0.0,
-        "cap": 28231.0,
-        "vol": 25.33
+        "close": 1115.0,
+        "change_pct": 2.29,
+        "cap": 28878.5,
+        "vol": 73.48
       },
       {
         "code": "2303",
         "name": "聯電",
         "sector": "半導體",
-        "close": 84.0,
-        "change_pct": 0.0,
-        "cap": 20361.6,
-        "vol": 11.25
-      },
-      {
-        "code": "1303",
-        "name": "南亞",
-        "sector": "石化",
-        "close": 194.0,
-        "change_pct": 0.0,
-        "cap": 15151.4,
-        "vol": 89.96
+        "close": 83.0,
+        "change_pct": -1.19,
+        "cap": 20119.2,
+        "vol": 49.87
       },
       {
         "code": "2345",
         "name": "智邦",
         "sector": "電子",
-        "close": 1705.0,
-        "change_pct": 0.0,
-        "cap": 14151.5,
-        "vol": 85.69
+        "close": 1875.0,
+        "change_pct": 9.97,
+        "cap": 15562.5,
+        "vol": 100.28
       },
       {
-        "code": "2881",
-        "name": "富邦金",
-        "sector": "金融",
-        "close": 128.0,
-        "change_pct": 0.0,
-        "cap": 13568.0,
-        "vol": 4.95
-      },
-      {
-        "code": "2882",
-        "name": "國泰金",
-        "sector": "金融",
-        "close": 94.7,
-        "change_pct": 0.0,
-        "cap": 13371.6,
-        "vol": 3.07
+        "code": "1303",
+        "name": "南亞",
+        "sector": "石化",
+        "close": 181.5,
+        "change_pct": -6.44,
+        "cap": 14175.1,
+        "vol": 157.82
       },
       {
         "code": "2412",
         "name": "中華電",
         "sector": "電信",
-        "close": 172.0,
-        "change_pct": -1.71,
-        "cap": 13347.2,
-        "vol": 4.14
+        "close": 174.5,
+        "change_pct": -0.29,
+        "cap": 13541.2,
+        "vol": 18.35
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "sector": "金融",
+        "close": 127.0,
+        "change_pct": -0.78,
+        "cap": 13462.0,
+        "vol": 51.82
+      },
+      {
+        "code": "2882",
+        "name": "國泰金",
+        "sector": "金融",
+        "close": 94.4,
+        "change_pct": -0.32,
+        "cap": 13329.3,
+        "vol": 19.23
       },
       {
         "code": "2891",
         "name": "中信金",
         "sector": "金融",
-        "close": 57.4,
-        "change_pct": -1.54,
-        "cap": 11089.7,
-        "vol": 8.11
+        "close": 57.9,
+        "change_pct": -0.69,
+        "cap": 11186.3,
+        "vol": 36.01
       },
       {
         "code": "2357",
         "name": "華碩",
         "sector": "電子",
-        "close": 800.0,
-        "change_pct": 0.0,
-        "cap": 10800.0,
-        "vol": 3.02
+        "close": 801.0,
+        "change_pct": 0.12,
+        "cap": 10813.5,
+        "vol": 13.63
       },
       {
         "code": "2603",
         "name": "長榮",
         "sector": "航運",
-        "close": 264.5,
-        "change_pct": -1.86,
-        "cap": 10024.5,
-        "vol": 10.67
+        "close": 271.0,
+        "change_pct": 0.56,
+        "cap": 10270.9,
+        "vol": 63.32
       },
       {
         "code": "2379",
         "name": "瑞昱",
         "sector": "半導體",
-        "close": 917.0,
-        "change_pct": 0.0,
-        "cap": 9628.5,
-        "vol": 35.83
+        "close": 959.0,
+        "change_pct": 4.58,
+        "cap": 10069.5,
+        "vol": 109.67
       },
       {
         "code": "2885",
         "name": "元大金",
         "sector": "金融",
-        "close": 59.4,
-        "change_pct": 0.0,
-        "cap": 9082.3,
-        "vol": 4.09
+        "close": 58.2,
+        "change_pct": -2.02,
+        "cap": 8898.8,
+        "vol": 28.76
       },
       {
         "code": "2382",
         "name": "廣達",
         "sector": "電子",
-        "close": 289.0,
-        "change_pct": 0.0,
-        "cap": 7282.8,
-        "vol": 5.57
+        "close": 283.5,
+        "change_pct": -1.9,
+        "cap": 7144.2,
+        "vol": 25.62
       },
       {
         "code": "2884",
         "name": "玉山金",
         "sector": "金融",
-        "close": 36.85,
-        "change_pct": 0.0,
-        "cap": 6710.4,
-        "vol": 2.9
-      },
-      {
-        "code": "3231",
-        "name": "緯創",
-        "sector": "電子",
-        "close": 149.5,
-        "change_pct": 0.0,
-        "cap": 5725.8,
-        "vol": 5.73
+        "close": 36.9,
+        "change_pct": 0.14,
+        "cap": 6719.5,
+        "vol": 13.84
       },
       {
         "code": "3008",
         "name": "大立光",
         "sector": "半導體",
-        "close": 4210.0,
-        "change_pct": 0.0,
-        "cap": 5641.4,
-        "vol": 29.3
+        "close": 4355.0,
+        "change_pct": 3.44,
+        "cap": 5835.7,
+        "vol": 59.14
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "sector": "電子",
+        "close": 150.5,
+        "change_pct": 0.67,
+        "cap": 5764.1,
+        "vol": 21.08
       },
       {
         "code": "1216",
         "name": "統一",
         "sector": "消費",
-        "close": 78.0,
-        "change_pct": 0.0,
-        "cap": 4430.4,
-        "vol": 0.96
+        "close": 78.7,
+        "change_pct": 0.9,
+        "cap": 4470.2,
+        "vol": 4.22
       },
       {
         "code": "3045",
@@ -3132,7 +3134,7 @@
         "close": 129.0,
         "change_pct": 0.0,
         "cap": 4334.4,
-        "vol": 1.48
+        "vol": 11.77
       },
       {
         "code": "2886",
@@ -3141,34 +3143,34 @@
         "close": 43.15,
         "change_pct": 0.0,
         "cap": 4202.8,
-        "vol": 4.14
+        "vol": 44.13
       },
       {
         "code": "5880",
         "name": "合庫金",
         "sector": "金融",
-        "close": 24.45,
-        "change_pct": 0.0,
-        "cap": 3951.1,
-        "vol": 1.8
+        "close": 24.15,
+        "change_pct": -1.23,
+        "cap": 3902.6,
+        "vol": 3.26
       },
       {
         "code": "1301",
         "name": "台塑",
         "sector": "石化",
-        "close": 60.2,
-        "change_pct": 0.0,
-        "cap": 3828.7,
-        "vol": 2.14
+        "close": 58.9,
+        "change_pct": -2.16,
+        "cap": 3746.0,
+        "vol": 5.75
       },
       {
         "code": "2892",
         "name": "第一金",
         "sector": "金融",
-        "close": 32.35,
-        "change_pct": 0.0,
-        "cap": 3626.4,
-        "vol": 2.8
+        "close": 32.4,
+        "change_pct": 0.15,
+        "cap": 3632.0,
+        "vol": 30.92
       },
       {
         "code": "4904",
@@ -3177,34 +3179,34 @@
         "close": 103.0,
         "change_pct": 0.0,
         "cap": 3460.8,
-        "vol": 3.82
+        "vol": 12.17
       },
       {
         "code": "2002",
         "name": "中鋼",
         "sector": "鋼鐵",
-        "close": 17.4,
-        "change_pct": 0.0,
-        "cap": 2740.5,
-        "vol": 0.83
+        "close": 17.2,
+        "change_pct": -1.15,
+        "cap": 2709.0,
+        "vol": 2.01
       },
       {
         "code": "2609",
         "name": "陽明",
         "sector": "航運",
-        "close": 62.5,
-        "change_pct": 0.0,
-        "cap": 1887.5,
-        "vol": 3.52
+        "close": 62.7,
+        "change_pct": 0.32,
+        "cap": 1893.5,
+        "vol": 7.45
       },
       {
         "code": "2324",
         "name": "仁寶",
         "sector": "電子",
-        "close": 26.45,
-        "change_pct": 0.0,
-        "cap": 1124.1,
-        "vol": 0.85
+        "close": 26.2,
+        "change_pct": -0.95,
+        "cap": 1113.5,
+        "vol": 3.44
       }
     ],
     "tpex": [
@@ -3212,64 +3214,64 @@
         "code": "6223",
         "name": "旺矽",
         "sector": "半導體",
-        "close": 3060.0,
-        "change_pct": 0.0,
-        "cap": 3060.0,
-        "vol": 7.28
+        "close": 3040.0,
+        "change_pct": -0.65,
+        "cap": 3040.0,
+        "vol": 15.9
       },
       {
         "code": "5274",
         "name": "信驊",
         "sector": "半導體",
-        "close": 9725.0,
-        "change_pct": 0.0,
-        "cap": 2917.5,
-        "vol": 10.31
+        "close": 9915.0,
+        "change_pct": 1.95,
+        "cap": 2974.5,
+        "vol": 21.12
       },
       {
         "code": "3529",
         "name": "力旺",
         "sector": "半導體",
-        "close": 3980.0,
-        "change_pct": 0.0,
-        "cap": 2189.0,
-        "vol": 29.45
+        "close": 4035.0,
+        "change_pct": 1.38,
+        "cap": 2219.2,
+        "vol": 57.38
       },
       {
         "code": "3661",
         "name": "世芯",
         "sector": "半導體",
-        "close": 3920.0,
-        "change_pct": 0.0,
-        "cap": 2077.6,
-        "vol": 39.32
+        "close": 3965.0,
+        "change_pct": 1.15,
+        "cap": 2101.5,
+        "vol": 68.4
       },
       {
         "code": "3533",
         "name": "嘉澤",
         "sector": "連接器",
-        "close": 1760.0,
-        "change_pct": 0.0,
-        "cap": 985.6,
-        "vol": 1.62
+        "close": 1775.0,
+        "change_pct": 0.85,
+        "cap": 994.0,
+        "vol": 7.12
       },
       {
         "code": "8299",
         "name": "群聯",
         "sector": "半導體",
-        "close": 1805.0,
-        "change_pct": 0.0,
-        "cap": 758.1,
-        "vol": 43.45
+        "close": 1845.0,
+        "change_pct": 2.22,
+        "cap": 774.9,
+        "vol": 143.39
       },
       {
         "code": "3034",
         "name": "聯詠",
         "sector": "半導體",
-        "close": 439.5,
-        "change_pct": 0.0,
-        "cap": 553.8,
-        "vol": 7.53
+        "close": 443.5,
+        "change_pct": 0.91,
+        "cap": 558.8,
+        "vol": 13.2
       },
       {
         "code": "5269",
@@ -3278,25 +3280,25 @@
         "close": 1180.0,
         "change_pct": 0.0,
         "cap": 542.8,
-        "vol": 2.01
+        "vol": 7.52
       },
       {
         "code": "3081",
         "name": "聯亞",
         "sector": "半導體",
-        "close": 1400.0,
-        "change_pct": 0.0,
-        "cap": 378.0,
-        "vol": 18.07
+        "close": 1370.0,
+        "change_pct": -2.14,
+        "cap": 369.9,
+        "vol": 35.35
       },
       {
         "code": "6415",
         "name": "矽力",
         "sector": "半導體",
-        "close": 318.5,
-        "change_pct": 0.0,
-        "cap": 229.3,
-        "vol": 0.92
+        "close": 317.5,
+        "change_pct": -0.31,
+        "cap": 228.6,
+        "vol": 2.05
       },
       {
         "code": "3596",
@@ -3305,63 +3307,64 @@
         "close": 226.0,
         "change_pct": 9.98,
         "cap": 104.0,
-        "vol": 23.81
+        "vol": 24.9
       },
       {
         "code": "3702",
         "name": "大聯大",
         "sector": "通路",
-        "close": 88.6,
-        "change_pct": 0.0,
-        "cap": 76.2,
-        "vol": 4.27
+        "close": 89.1,
+        "change_pct": 0.56,
+        "cap": 76.6,
+        "vol": 13.37
       },
       {
         "code": "4919",
         "name": "新唐",
         "sector": "半導體",
-        "close": 116.0,
-        "change_pct": 0.0,
-        "cap": 62.6,
-        "vol": 2.69
+        "close": 119.0,
+        "change_pct": 2.59,
+        "cap": 64.3,
+        "vol": 7.12
       },
       {
         "code": "5388",
         "name": "中磊",
         "sector": "網通",
-        "close": 118.5,
-        "change_pct": 5.33,
-        "cap": 53.3,
-        "vol": 5.72
+        "close": 120.0,
+        "change_pct": 6.67,
+        "cap": 54.0,
+        "vol": 11.44
       },
       {
         "code": "6269",
         "name": "台郡",
         "sector": "軟板",
-        "close": 52.8,
-        "change_pct": 0.0,
-        "cap": 44.4,
-        "vol": 0.25
+        "close": 52.4,
+        "change_pct": -0.76,
+        "cap": 44.0,
+        "vol": 0.66
       }
     ]
   },
   "scan": {
-    "as_of": "2026/12/31 10:24",
+    "as_of": "2026/12/31 15:54",
     "candidates": [
       {
         "code": "2603",
         "name": "長榮",
-        "close": 269.5,
-        "change_pct": 3.26,
-        "vol_b": 33.6,
-        "tech_score": 38,
+        "close": 271.0,
+        "change_pct": 0.56,
+        "vol_b": 63.2,
+        "tech_score": 46,
         "chip_score": 30,
         "val_score": 10,
-        "total_score": 78,
+        "total_score": 86,
         "signals": [
           "多頭排列",
-          "RSI59",
+          "RSI60",
           "MACD↑",
+          "量增2.4×",
           "外資↑",
           "投信↑",
           "法人雙買",
@@ -3371,41 +3374,18 @@
         "div_yield": 5.94
       },
       {
-        "code": "3596",
-        "name": "智易",
-        "close": 205.5,
-        "change_pct": -2.14,
-        "vol_b": 10.8,
-        "tech_score": 40,
-        "chip_score": 26,
-        "val_score": 10,
-        "total_score": 76,
-        "signals": [
-          "多頭排列",
-          "MACD↑",
-          "量增1.6×",
-          "↑64%",
-          "外資↑",
-          "投信↑",
-          "法人雙買",
-          "殖4.4%"
-        ],
-        "pe": 205.5,
-        "div_yield": 4.38
-      },
-      {
         "code": "2618",
         "name": "長榮航",
-        "close": 47.5,
-        "change_pct": 3.26,
-        "vol_b": 9.5,
-        "tech_score": 35,
+        "close": 48.8,
+        "change_pct": 2.74,
+        "vol_b": 27.0,
+        "tech_score": 38,
         "chip_score": 30,
         "val_score": 10,
-        "total_score": 75,
+        "total_score": 78,
         "signals": [
           "多頭排列",
-          "RSI64",
+          "RSI66",
           "MACD↑",
           "外資↑",
           "投信↑",
@@ -3416,61 +3396,106 @@
         "div_yield": 4.21
       },
       {
-        "code": "2609",
-        "name": "陽明",
-        "close": 62.5,
-        "change_pct": 2.46,
-        "vol_b": 11.3,
-        "tech_score": 34,
-        "chip_score": 30,
-        "val_score": 5,
-        "total_score": 69,
+        "code": "3596",
+        "name": "智易",
+        "close": 226.0,
+        "change_pct": 9.98,
+        "vol_b": 24.6,
+        "tech_score": 40,
+        "chip_score": 26,
+        "val_score": 10,
+        "total_score": 76,
         "signals": [
-          "RSI67",
+          "多頭排列",
           "MACD↑",
-          "↑9%",
+          "量增2.2×",
+          "↑64%",
+          "外資↑",
+          "投信↑",
+          "法人雙買",
+          "殖4.4%"
+        ],
+        "pe": 205.5,
+        "div_yield": 4.38
+      },
+      {
+        "code": "2610",
+        "name": "華航",
+        "close": 22.1,
+        "change_pct": 4.49,
+        "vol_b": 10.1,
+        "tech_score": 31,
+        "chip_score": 30,
+        "val_score": 10,
+        "total_score": 71,
+        "signals": [
+          "RSI56",
+          "量增1.7×",
           "外資↑",
           "投信↑",
           "法人雙買"
         ],
-        "pe": 62.5,
-        "div_yield": 3.2
+        "pe": 21.15,
+        "div_yield": 3.83
       },
       {
-        "code": "8454",
-        "name": "富邦媒",
-        "close": 233.5,
-        "change_pct": 4.71,
-        "vol_b": 7.8,
-        "tech_score": 30,
-        "chip_score": 26,
+        "code": "1476",
+        "name": "儒鴻",
+        "close": 388.0,
+        "change_pct": 3.6,
+        "vol_b": 10.2,
+        "tech_score": 38,
+        "chip_score": 22,
         "val_score": 10,
-        "total_score": 66,
+        "total_score": 70,
         "signals": [
-          "RSI63",
+          "多頭排列",
           "MACD↑",
+          "量增1.7×",
           "外資↑",
           "投信↑",
           "法人雙買",
-          "殖4.3%"
+          "殖4.0%"
         ],
-        "pe": 233.5,
-        "div_yield": 4.28
+        "pe": 374.5,
+        "div_yield": 4.01
+      },
+      {
+        "code": "2474",
+        "name": "可成",
+        "close": 206.5,
+        "change_pct": 0.98,
+        "vol_b": 10.2,
+        "tech_score": 46,
+        "chip_score": 12,
+        "val_score": 10,
+        "total_score": 68,
+        "signals": [
+          "多頭排列",
+          "RSI58",
+          "MACD↑",
+          "量增2.0×",
+          "外資↑",
+          "殖5.0%"
+        ],
+        "pe": 204.5,
+        "div_yield": 5.02
       },
       {
         "code": "3023",
         "name": "信邦",
-        "close": 300.5,
-        "change_pct": -7.11,
-        "vol_b": 12.3,
-        "tech_score": 42,
+        "close": 307.5,
+        "change_pct": 2.33,
+        "vol_b": 11.3,
+        "tech_score": 50,
         "chip_score": 12,
         "val_score": 5,
-        "total_score": 59,
+        "total_score": 67,
         "signals": [
           "多頭排列",
-          "RSI54",
+          "RSI55",
           "MACD↑",
+          "量增1.6×",
           "↑10%",
           "外資↑"
         ],
@@ -3480,17 +3505,18 @@
       {
         "code": "6416",
         "name": "瑞祺電通",
-        "close": 220.5,
-        "change_pct": 5.76,
-        "vol_b": 55.1,
-        "tech_score": 32,
+        "close": 227.0,
+        "change_pct": 2.95,
+        "vol_b": 48.5,
+        "tech_score": 40,
         "chip_score": 26,
         "val_score": 0,
-        "total_score": 58,
+        "total_score": 66,
         "signals": [
           "多頭排列",
           "MACD↑",
-          "↑96%",
+          "量增2.2×",
+          "↑97%",
           "外資↑",
           "投信↑",
           "法人雙買"
@@ -3499,58 +3525,19 @@
         "div_yield": 1.27
       },
       {
-        "code": "2480",
-        "name": "敦陽科",
-        "close": 232.5,
-        "change_pct": 9.93,
-        "vol_b": 10.5,
-        "tech_score": 40,
-        "chip_score": 12,
-        "val_score": 5,
-        "total_score": 57,
-        "signals": [
-          "多頭排列",
-          "MACD↑",
-          "量增5.1×",
-          "↑31%",
-          "投信↑"
-        ],
-        "pe": 232.5,
-        "div_yield": 3.35
-      },
-      {
-        "code": "2474",
-        "name": "可成",
-        "close": 204.5,
-        "change_pct": 2.0,
-        "vol_b": 9.1,
-        "tech_score": 35,
-        "chip_score": 12,
-        "val_score": 10,
-        "total_score": 57,
-        "signals": [
-          "多頭排列",
-          "RSI54",
-          "MACD↑",
-          "外資↑",
-          "殖5.0%"
-        ],
-        "pe": 204.5,
-        "div_yield": 5.02
-      },
-      {
         "code": "2353",
         "name": "宏碁",
-        "close": 30.65,
-        "change_pct": -1.45,
-        "vol_b": 10.0,
-        "tech_score": 34,
+        "close": 31.15,
+        "change_pct": 1.63,
+        "vol_b": 12.7,
+        "tech_score": 42,
         "chip_score": 12,
         "val_score": 10,
-        "total_score": 56,
+        "total_score": 64,
         "signals": [
-          "RSI68",
+          "RSI69",
           "MACD↑",
+          "量增3.5×",
           "↑12%",
           "投信↑",
           "殖4.2%"
@@ -3559,178 +3546,102 @@
         "div_yield": 4.24
       },
       {
-        "code": "7750",
-        "name": "新代",
-        "close": 1555.0,
-        "change_pct": -3.12,
-        "vol_b": 9.4,
-        "tech_score": 34,
-        "chip_score": 22,
-        "val_score": 0,
-        "total_score": 56,
-        "signals": [
-          "RSI67",
-          "MACD↑",
-          "↑24%",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 1555.0,
-        "div_yield": 1.03
-      },
-      {
-        "code": "2412",
-        "name": "中華電",
-        "close": 175.0,
-        "change_pct": 1.74,
-        "vol_b": 25.3,
-        "tech_score": 38,
+        "code": "4938",
+        "name": "和碩",
+        "close": 92.4,
+        "change_pct": -2.22,
+        "vol_b": 10.5,
+        "tech_score": 42,
         "chip_score": 12,
-        "val_score": 5,
-        "total_score": 55,
+        "val_score": 10,
+        "total_score": 64,
         "signals": [
-          "多頭排列",
-          "RSI59",
+          "RSI68",
           "MACD↑",
-          "外資↑"
+          "量增1.6×",
+          "↑9%",
+          "投信↑",
+          "殖4.2%"
         ],
-        "pe": 175.0,
-        "div_yield": 2.97
+        "pe": 94.5,
+        "div_yield": 4.24
       },
       {
         "code": "2464",
         "name": "盟立",
-        "close": 203.5,
-        "change_pct": 1.24,
-        "vol_b": 107.2,
-        "tech_score": 42,
+        "close": 207.5,
+        "change_pct": 1.97,
+        "vol_b": 127.4,
+        "tech_score": 50,
         "chip_score": 12,
         "val_score": 0,
-        "total_score": 54,
+        "total_score": 62,
         "signals": [
           "多頭排列",
-          "RSI62",
+          "RSI59",
           "MACD↑",
-          "↑27%",
+          "量增1.8×",
+          "↑22%",
           "投信↑"
         ],
         "pe": 203.5,
         "div_yield": 0.23
       },
       {
-        "code": "2345",
-        "name": "智邦",
-        "close": 1705.0,
-        "change_pct": -0.29,
-        "vol_b": 37.3,
+        "code": "6139",
+        "name": "亞翔",
+        "close": 659.0,
+        "change_pct": 6.29,
+        "vol_b": 39.3,
         "tech_score": 42,
         "chip_score": 12,
-        "val_score": 0,
-        "total_score": 54,
-        "signals": [
-          "多頭排列",
-          "RSI57",
-          "MACD↑",
-          "↑18%",
-          "投信↑"
-        ],
-        "pe": 1705.0,
-        "div_yield": 0.88
-      },
-      {
-        "code": "6526",
-        "name": "達發",
-        "close": 897.0,
-        "change_pct": -2.07,
-        "vol_b": 19.4,
-        "tech_score": 42,
-        "chip_score": 12,
-        "val_score": 0,
-        "total_score": 54,
-        "signals": [
-          "多頭排列",
-          "RSI70",
-          "MACD↑",
-          "↑31%",
-          "投信↑"
-        ],
-        "pe": 897.0,
-        "div_yield": 1.51
-      },
-      {
-        "code": "3022",
-        "name": "威強電",
-        "close": 101.0,
-        "change_pct": -1.46,
-        "vol_b": 11.8,
-        "tech_score": 40,
-        "chip_score": 8,
         "val_score": 5,
-        "total_score": 53,
+        "total_score": 59,
         "signals": [
-          "多頭排列",
+          "RSI63",
           "MACD↑",
-          "量增1.9×",
-          "↑63%",
-          "外資↑"
-        ],
-        "pe": 101.0,
-        "div_yield": 3.47
-      },
-      {
-        "code": "3653",
-        "name": "健策",
-        "close": 5570.0,
-        "change_pct": 1.0,
-        "vol_b": 52.8,
-        "tech_score": 30,
-        "chip_score": 22,
-        "val_score": 0,
-        "total_score": 52,
-        "signals": [
-          "RSI56",
-          "MACD↑",
-          "外資↑",
-          "投信↑",
-          "法人雙買"
-        ],
-        "pe": 5570.0,
-        "div_yield": 0.39
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "close": 226.0,
-        "change_pct": -1.74,
-        "vol_b": 29.1,
-        "tech_score": 34,
-        "chip_score": 12,
-        "val_score": 5,
-        "total_score": 51,
-        "signals": [
-          "RSI58",
-          "MACD↑",
+          "量增4.8×",
           "↑9%",
           "投信↑"
         ],
-        "pe": 226.0,
-        "div_yield": 2.21
+        "pe": 620.0,
+        "div_yield": 3.71
+      },
+      {
+        "code": "2412",
+        "name": "中華電",
+        "close": 174.5,
+        "change_pct": -0.29,
+        "vol_b": 18.4,
+        "tech_score": 42,
+        "chip_score": 12,
+        "val_score": 5,
+        "total_score": 59,
+        "signals": [
+          "多頭排列",
+          "RSI63",
+          "MACD↑",
+          "↑8%",
+          "外資↑"
+        ],
+        "pe": 175.0,
+        "div_yield": 2.97
       },
       {
         "code": "2049",
         "name": "上銀",
-        "close": 386.0,
-        "change_pct": -3.02,
-        "vol_b": 30.1,
-        "tech_score": 42,
+        "close": 396.5,
+        "change_pct": 2.72,
+        "vol_b": 80.1,
+        "tech_score": 50,
         "chip_score": 8,
         "val_score": 0,
-        "total_score": 50,
+        "total_score": 58,
         "signals": [
           "多頭排列",
           "RSI64",
           "MACD↑",
+          "量增1.8×",
           "↑33%",
           "投信↑"
         ],
@@ -3738,24 +3649,127 @@
         "div_yield": 0.52
       },
       {
-        "code": "2395",
-        "name": "研華",
-        "close": 805.0,
-        "change_pct": -3.94,
-        "vol_b": 27.4,
-        "tech_score": 42,
+        "code": "2359",
+        "name": "所羅門",
+        "close": 124.5,
+        "change_pct": 1.22,
+        "vol_b": 32.6,
+        "tech_score": 50,
         "chip_score": 8,
         "val_score": 0,
-        "total_score": 50,
+        "total_score": 58,
         "signals": [
           "多頭排列",
           "RSI69",
           "MACD↑",
-          "↑33%",
+          "量增1.6×",
+          "↑38%",
           "外資↑"
         ],
-        "pe": 805.0,
-        "div_yield": 1.39
+        "pe": 123.0,
+        "div_yield": 0.81
+      },
+      {
+        "code": "2466",
+        "name": "冠西電",
+        "close": 454.5,
+        "change_pct": 1.0,
+        "vol_b": 30.8,
+        "tech_score": 50,
+        "chip_score": 8,
+        "val_score": 0,
+        "total_score": 58,
+        "signals": [
+          "多頭排列",
+          "RSI60",
+          "MACD↑",
+          "量增2.0×",
+          "↑11%",
+          "外資↑"
+        ],
+        "pe": 450.0,
+        "div_yield": null
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "close": 959.0,
+        "change_pct": 4.58,
+        "vol_b": 109.7,
+        "tech_score": 40,
+        "chip_score": 12,
+        "val_score": 5,
+        "total_score": 57,
+        "signals": [
+          "多頭排列",
+          "MACD↑",
+          "量增1.8×",
+          "↑32%",
+          "外資↑"
+        ],
+        "pe": 917.0,
+        "div_yield": 2.73
+      },
+      {
+        "code": "2480",
+        "name": "敦陽科",
+        "close": 255.5,
+        "change_pct": 9.89,
+        "vol_b": 40.4,
+        "tech_score": 40,
+        "chip_score": 12,
+        "val_score": 5,
+        "total_score": 57,
+        "signals": [
+          "多頭排列",
+          "MACD↑",
+          "量增9.1×",
+          "↑38%",
+          "投信↑"
+        ],
+        "pe": 232.5,
+        "div_yield": 3.35
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "close": 309.0,
+        "change_pct": 2.66,
+        "vol_b": 40.0,
+        "tech_score": 40,
+        "chip_score": 12,
+        "val_score": 5,
+        "total_score": 57,
+        "signals": [
+          "多頭排列",
+          "MACD↑",
+          "量增2.6×",
+          "↑30%",
+          "投信↑"
+        ],
+        "pe": 301.0,
+        "div_yield": 3.91
+      },
+      {
+        "code": "3715",
+        "name": "定穎投控",
+        "close": 163.5,
+        "change_pct": 3.81,
+        "vol_b": 33.6,
+        "tech_score": 35,
+        "chip_score": 22,
+        "val_score": 0,
+        "total_score": 57,
+        "signals": [
+          "多頭排列",
+          "RSI51",
+          "MACD↑",
+          "外資↑",
+          "投信↑",
+          "法人雙買"
+        ],
+        "pe": 157.5,
+        "div_yield": 0.69
       }
     ],
     "is_cached": false
