@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T10:35:55.232627+08:00",
-  "last_updated_utc": "2027-01-01T02:35:55.232639+00:00",
+  "last_updated": "2027-01-01T16:06:32.567423+08:00",
+  "last_updated_utc": "2027-01-01T08:06:32.567436+00:00",
   "vix": {
     "vix9d": {
       "symbol": "^VIX9D",
@@ -80,9 +80,9 @@
       "ma240_diff_pct": -0.67,
       "high_recent": 7811.54,
       "high_recent_diff_pct": -6.99,
-      "volume_today": 2139651000.0,
+      "volume_today": 4319710000.0,
       "volume_max_recent": 8882850000.0,
-      "volume_ratio": 24.1
+      "volume_ratio": 48.6
     },
     "nasdaq": {
       "symbol": "^IXIC",
@@ -101,9 +101,9 @@
       "ma240_diff_pct": -1.88,
       "high_recent": 27538.69,
       "high_recent_diff_pct": -11.06,
-      "volume_today": 5893253000.0,
+      "volume_today": 6931840000.0,
       "volume_max_recent": 13357710000.0,
-      "volume_ratio": 44.1
+      "volume_ratio": 51.9
     },
     "dji": {
       "symbol": "^DJI",
@@ -122,7 +122,7 @@
       "ma240_diff_pct": -2.12,
       "high_recent": 53356.12,
       "high_recent_diff_pct": -7.19,
-      "volume_today": 373683592.0,
+      "volume_today": 373680000.0,
       "volume_max_recent": 1240570000.0,
       "volume_ratio": 30.1
     },
@@ -589,7 +589,6 @@
     },
     "vix": {
       "dates": [
-        "2026-10-09",
         "2026-10-12",
         "2026-10-13",
         "2026-10-14",
@@ -650,7 +649,6 @@
         "2026-12-31"
       ],
       "closes": [
-        14.84,
         15.21,
         15.27,
         16.87,
@@ -2387,20 +2385,22 @@
     }
   },
   "cnn_fear_greed": {
-    "current": 40.8,
+    "current": 40.7,
     "rating": "fear",
-    "data_timestamp": "2026-12-31T23:59:57Z",
-    "prev_close": 44.4,
+    "data_timestamp": "2027-01-01T01:00:00Z",
+    "prev_close": 40.8,
     "prev_1week": 52.4,
-    "prev_1month": 30.0,
+    "prev_1month": 32.5,
     "prev_1year": 43.3,
     "history_dates": [
       1798675200000.0,
-      1798761597000.0
+      1798761600000.0,
+      1798765200000.0
     ],
     "history_values": [
-      40.8,
-      40.8
+      40.7,
+      40.7,
+      40.7
     ]
   },
   "institutional": {
@@ -2855,7 +2855,7 @@
       },
       {
         "indicator": "CNN恐懼貪婪",
-        "value": 40.8,
+        "value": 40.7,
         "signal": 25,
         "label": "CNN恐懼(41：26-45)：市場偏悲觀，偏多",
         "weight": "15%"
@@ -2877,47 +2877,35 @@
   },
   "analysis": "【市場總覽】\n台股加權指數目前報 38,835 點。\n\n【波動率分析】\n美股VIX目前為 17.69，市場情緒正常。\nVIX期限結構正常順向（VIX9D=15.28 < VIX=17.69 < VIX3M=19.80），市場處於相對平靜狀態。\n\n【市場情緒分析】\nCNN恐懼貪婪指數目前為 41（恐懼）。\n市場偏向悲觀，但未達極端，可逐步加碼。\n\n【三大法人動向】\n今日三大法人合計賣超 206.4 億元。\n  • 外資：賣超 214.7 億元（市場主力，對台股方向影響最大）\n  • 投信：賣超 3.9 億元（國內基金動向，反映內資信心）\n  • 自營商：買超 12.2 億元（短線交易為主，可作輔助參考）\n\n【綜合研判】\n綜合波動率指標、市場情緒及法人動向，本系統計算綜合信號分數為 -18.2 分（滿分 ±100），\n目前市場判斷為「中性觀望」。\n市場訊號混合，建議維持現有倉位，耐心等待更明確的方向突破。可關注成交量及外資動向變化。\n\n⚠️ 本分析僅供參考，不構成投資建議。投資有風險，入市需謹慎。",
   "drai": {
-    "as_of": "12/31/2026",
+    "as_of": "01/04/2027",
     "holdings": [
       {
-        "ticker": "FGXXX",
-        "weight": 19.92
+        "ticker": "USDU",
+        "weight": 32.43
       },
       {
-        "ticker": "SPXL",
-        "weight": 17.18
+        "ticker": "TLT",
+        "weight": 20.87
+      },
+      {
+        "ticker": "FGXXX",
+        "weight": 19.17
+      },
+      {
+        "ticker": "GDX",
+        "weight": 8.39
       },
       {
         "ticker": "TQQQ",
-        "weight": 16.65
+        "weight": 6.55
       },
       {
-        "ticker": "HYG",
-        "weight": 14.06
-      },
-      {
-        "ticker": "BND",
-        "weight": 14.01
-      },
-      {
-        "ticker": "IEF",
-        "weight": 14.0
-      },
-      {
-        "ticker": "UDOW",
-        "weight": 1.89
-      },
-      {
-        "ticker": "TNA",
-        "weight": 1.77
-      },
-      {
-        "ticker": "SOXL",
-        "weight": 1.54
+        "ticker": "SPXL",
+        "weight": 6.52
       },
       {
         "ticker": "Cash&Other",
-        "weight": -1.01
+        "weight": 6.01
       }
     ]
   },
@@ -3334,7 +3322,7 @@
     ]
   },
   "scan": {
-    "as_of": "2027/01/01 10:35",
+    "as_of": "2027/01/01 16:06",
     "candidates": [
       {
         "code": "2464",
